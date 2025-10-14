@@ -10,7 +10,7 @@ the URL which directs our request to the appropriate code. For example:
       computer is set up to receive HTTP requests.*
     - HTTP Requests have 3 important components:
         - **Head**: stores meta-data regarding the request
-        - **Body**: stores the important data that the client is trying to give the server
+        - **Body**: stores the important dat|a that the client is trying to give the server
         - **HTTP Verb**: Describes what type of operation we want the server to do.
             - There are many HTTP verbs but let's look at the most common:
                 - `GET`: retrieve records from our DB
